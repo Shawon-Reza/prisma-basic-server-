@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "user" ALTER COLUMN "profile" DROP NOT NULL,
+ALTER COLUMN "profile" DROP DEFAULT;
